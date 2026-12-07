@@ -26,6 +26,7 @@ function App() {
   <a href="#home">Home</a>
   <a href="#about">About</a>
   <a href="#projects">Projects</a>
+  <a href="#websites">Web Development</a>
   <a href="#creative">Creative</a>
   <a href="#experience">Experience</a>
   <a href="#skills">Skills</a>
@@ -250,8 +251,75 @@ function App() {
 
    </div>
 </section>
+<section className="websites-section" id="websites">
+  <p className="section-label">03 / WEB DESIGN & DEVELOPMENT</p>
+
+  <h2>
+    Building ideas into <span>digital experiences.</span>
+  </h2>
+
+  <p className="websites-intro">
+    A collection of websites and web applications I have designed
+    and developed, combining creativity, technology and problem-solving.
+  </p>
+
+  <div className="project-grid">
+
+    <article className="project-card">
+      <span className="project-number">01</span>
+      <p className="project-category">PHOTOGRAPHY / PORTFOLIO WEBSITE</p>
+      <h3>Jamilah Ubaji Photography</h3>
+      <p>
+        A photography portfolio website designed to showcase
+        professional photography across different categories,
+        including children, family, graduation and photoshoots.
+      </p>
+      <a
+        href="https://jamilah-photography.vercel.app/"
+        target="_blank"
+        rel="noreferrer"
+        className="project-link"
+      >
+        VISIT LIVE WEBSITE ↗
+      </a>
+      <p>React · Vite · CSS</p>
+    </article>
+
+    <article className="project-card">
+      <span className="project-number">02</span>
+      <p className="project-category">DIGITAL AGENCY / BUSINESS WEBSITE</p>
+      <h3>BrandPilot Digital</h3>
+      <p>
+        A digital agency website presenting creative services,
+        brand identity, digital solutions and client enquiries.
+      </p>
+      <a
+        href="https://brandpilot-digital.vercel.app/"
+        target="_blank"
+        rel="noreferrer"
+        className="project-link"
+      >
+        VISIT LIVE WEBSITE ↗
+      </a>
+      <p>React · Vite · JavaScript · EmailJS</p>
+    </article>
+
+    <article className="project-card">
+  <span className="project-number">03</span>
+  <p className="project-category">E-COMMERCE / PERFUME WEBSITE</p>
+  <h3>Ramlah’s Sillage</h3>
+  <p>
+    An e-commerce website for a perfume business, designed
+    to showcase fragrance collections, provide a seamless
+    shopping experience and simplify online ordering.
+  </p>
+  <span className="project-link">IN DEVELOPMENT</span>
+  <p>React · Vite · JavaScript · CSS</p>
+</article>
+  </div>
+</section>
 <section className="creative-section" id="creative">
-  <p className="section-label">03 / CREATIVE PORTFOLIO</p>
+  <p className="section-label">04 / CREATIVE PORTFOLIO</p>
 
   <h2>
     Creativity with <span>purpose.</span>
@@ -322,7 +390,7 @@ function App() {
   </div>
 </section>
 <section className="experience-section" id="experience">
-  <p className="section-label">04 / PROFESSIONAL EXPERIENCE</p>
+  <p className="section-label">05 / PROFESSIONAL EXPERIENCE</p>
 
   <h2>
     Experience that <span>shapes perspective.</span>
@@ -386,7 +454,7 @@ function App() {
   </div>
 </section>
 <section className="skills-section" id="skills">
-  <p className="section-label">05 / SKILLS & EXPERTISE</p>
+  <p className="section-label">06 / SKILLS & EXPERTISE</p>
 
   <h2>
     What I bring <span>to the table.</span>
@@ -415,7 +483,7 @@ function App() {
   </div>
 </section>
 <section className="contact-section" id="contact">
-  <p className="section-label">06 / GET IN TOUCH</p>
+  <p className="section-label">07 / GET IN TOUCH</p>
 
   <h2>
     Let's create something <span>meaningful.</span>

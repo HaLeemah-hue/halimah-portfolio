@@ -801,3 +801,35 @@ a {
   font-size: 11px;
   box-sizing: border-box;
 }
+/* WEB DEVELOPMENT SECTION */
+
+.websites-section {
+  padding: 110px 12%;
+  border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.websites-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(38px, 5vw, 58px);
+  font-weight: 400;
+  line-height: 1.3;
+  margin-top: 30px;
+}
+
+.websites-section h2 span {
+  color: #d6ad60;
+}
+
+.websites-intro {
+  max-width: 600px;
+  color: #a5afba;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-top: 25px;
+}
+
+@media (max-width: 600px) {
+  .websites-section {
+    padding: 80px 7%;
+  }
+}
